@@ -57,6 +57,12 @@
       @media(max-width:950px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media(max-width:600px){.project-grid{grid-template-columns:1fr}.project-section-heading{align-items:flex-start;flex-direction:column;gap:12px}.project-art{min-height:120px}}
       @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card{transition:none}.project-card:hover{transform:none}}
+          /* Case-study link spans the card; source and demo links remain independent. */
+      .project-card{position:relative}
+      .project-case-link{color:inherit;text-decoration:none}
+      .project-case-link::after{content:"";position:absolute;inset:0;z-index:1;cursor:pointer}
+      .project-card:focus-within{outline:2px solid #0f766e;outline-offset:3px}
+      .project-links a{position:relative;z-index:2}
     </style>
   </head>
 
@@ -94,7 +100,7 @@
   </div>
   <div class="project-body">
     <p class="project-kicker">FLAGSHIP · AI SYSTEMS</p>
-    <h3>FramePilot</h3>
+    <h3><a class="project-case-link" href="projects/framepilot/index.html" aria-label="View FramePilot case study">FramePilot</a></h3>
     <p class="project-description">Local-first AI video production orchestrator, combining structured planning, measured narration, visual choreography and deterministic rendering.</p>
     <p class="project-detail"><strong>Engineering focus</strong><br>Durable Studio/worker workflows, versioned themes, PostgreSQL persistence, local inference, validation and media rendering.</p>
     <div class="project-tags"><span>TypeScript</span><span>Ollama</span><span>PostgreSQL</span><span>Remotion</span><span>FFmpeg</span><span>Docker</span></div>
@@ -109,7 +115,7 @@
   </div>
   <div class="project-body">
     <p class="project-kicker">APPLIED AI · AUTOMATION</p>
-    <h3>Jobpilot</h3>
+    <h3><a class="project-case-link" href="projects/jobpilot/index.html" aria-label="View Jobpilot case study">Jobpilot</a></h3>
     <p class="project-description">Local job discovery and application preparation, with multi-source listings, two-stage CV matching and evidence-backed reviews.</p>
     <p class="project-detail"><strong>Engineering focus</strong><br>Progressive scoring with a local decision model, on-demand LLM analysis, CV source validation and user-controlled application preparation.</p>
     <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Ollama</span><span>Local AI</span></div>
@@ -124,7 +130,7 @@
   </div>
   <div class="project-body">
     <p class="project-kicker">AI ENGINEERING · RETRIEVAL</p>
-    <h3>Local RAG</h3>
+    <h3><a class="project-case-link" href="projects/local-rag/index.html" aria-label="View Local RAG case study">Local RAG</a></h3>
     <p class="project-description">A retrieval-augmented generation system built from scratch, without an orchestration framework or external vector database.</p>
     <p class="project-detail"><strong>Engineering focus</strong><br>Document ingestion, overlapping chunks, local embeddings, NumPy cosine similarity and context-grounded answers.</p>
     <div class="project-tags"><span>Python</span><span>NumPy</span><span>Ollama</span><span>Embeddings</span></div>
@@ -139,7 +145,7 @@
   </div>
   <div class="project-body">
     <p class="project-kicker">APPLIED AI · PRODUCT</p>
-    <h3>Product Validator</h3>
+    <h3><a class="project-case-link" href="projects/product-validator/index.html" aria-label="View Product Validator case study">Product Validator</a></h3>
     <p class="project-description">A lightweight AI application that transforms an early product idea into a structured MVP assessment.</p>
     <p class="project-detail"><strong>Engineering focus</strong><br>Server-side model integration with structured output covering users, scope, features, risks and recommendations.</p>
     <div class="project-tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>OpenRouter</span></div>
@@ -154,7 +160,7 @@
   </div>
   <div class="project-body">
     <p class="project-kicker">AI WORKFLOWS · FULL STACK</p>
-    <h3>Chatlyn</h3>
+    <h3><a class="project-case-link" href="projects/chatlyn/index.html" aria-label="View Chatlyn case study">Chatlyn</a></h3>
     <p class="project-description">Hospitality messaging prototype with a unified inbox, suggested AI replies, rule-based automation and analytics.</p>
     <p class="project-detail"><strong>Engineering focus</strong><br>Separated messaging, rules, AI and analytics modules; Prisma-compatible mock data with a PostgreSQL schema.</p>
     <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>AI SDK</span><span>Prisma</span></div>
@@ -169,7 +175,7 @@
   </div>
   <div class="project-body">
     <p class="project-kicker">CONVERSATIONAL AI · HCI</p>
-    <h3>MoodWhisper</h3>
+    <h3><a class="project-case-link" href="projects/moodwhisper/index.html" aria-label="View MoodWhisper case study">MoodWhisper</a></h3>
     <p class="project-description">Emotion-aware voice interaction prototype extending Hume’s Empathic Voice Interface starter.</p>
     <p class="project-detail"><strong>Engineering focus</strong><br>Real-time voice sessions, available prosody indicators, audio visualization, Cognito authentication and exploratory survey interfaces.</p>
     <div class="project-tags"><span>Next.js</span><span>Hume EVI</span><span>AWS Cognito</span><span>Web Audio</span></div>
