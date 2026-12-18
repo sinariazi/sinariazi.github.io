@@ -64,7 +64,8 @@
       .project-card:focus-within{outline:2px solid #0f766e;outline-offset:3px}
       .project-links a{position:relative;z-index:2}
     </style>
-  </head>
+  <link rel="stylesheet" href="/privacy/consent.css">
+</head>
 
   <body class="bg-gray-100">
     <div class="max-w-6xl mx-auto px-4 py-10">
@@ -324,7 +325,8 @@
           ><i class="fab fa-linkedin"></i
         ></a>
       </div>
-    </footer>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "335e5c5f0e7b44e38f03c2e3c458755c"}'></script><!-- End Cloudflare Web Analytics -->
+    <nav class="privacy-links" aria-label="Privacy"><a href="/privacy/">Privacy policy</a><button type="button" data-privacy-settings hidden>Privacy settings</button></nav>
+</footer>
+  <aside id="privacy-notice" role="region" aria-labelledby="privacy-title" hidden><h2 id="privacy-title">Your privacy matters</h2><p>Optional, cookieless Cloudflare analytics help me understand visits and improve this portfolio. You can decline without affecting access.</p><a href="/privacy/">Privacy policy</a><div class="privacy-actions"><button type="button" id="privacy-decline">Decline analytics</button><button type="button" id="privacy-allow">Allow analytics</button></div><p class="privacy-status" id="privacy-status" aria-live="polite"></p></aside><script defer src="/privacy/consent.js"></script>
 </body>
 </html>
