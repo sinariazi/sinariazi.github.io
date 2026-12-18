@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sina Riazi — Founder & CEO | Mehr Kraft Digital</title>
+    <title>Sina Riazi — Software Engineering & Applied AI</title>
+    <meta name="description" content="Sina Riazi — software engineering, applied AI, solution architecture and selected technical projects." />
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link
@@ -16,12 +17,46 @@
     />
 
     <style>
-      body {
-        font-family: "Inter", sans-serif;
-      }
-      .badge {
-        @apply bg-teal-600 text-white text-xs px-3 py-1 rounded-full font-medium mr-2 mb-2 inline-block;
-      }
+      html { scroll-behavior:smooth; }
+      body {font-family:"Inter",system-ui,sans-serif;}
+      .badge { background:#0f766e;color:white;font-size:.75rem;padding:.3rem .75rem;border-radius:999px;font-weight:500;margin:0 .4rem .4rem 0;display:inline-block; }
+      .section-eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;font-weight:700;color:#0f766e;margin-bottom:12px}
+      .section-eyebrow span{height:2px;width:28px;background:#0f766e}
+      .project-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+      .project-section-heading h2{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.04em;color:#0f172a;line-height:1.12}
+      .project-section-heading p{max-width:640px;color:#475569;margin-top:12px;line-height:1.65}
+      .all-repos{white-space:nowrap;color:#0f766e;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+      .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+      .project-card{display:flex;flex-direction:column;background:#fff;border:1px solid #dce5e9;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px #0f172a08;transition:transform .18s,box-shadow .18s}
+      .project-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0f172a15}
+      .project-art{padding:18px;min-height:132px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:22px;position:relative;isolation:isolate}
+      .project-art:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:22px 22px}
+      .project-art-top{display:flex;justify-content:space-between;align-items:center}
+      .project-art-top>span:first-child{width:36px;height:36px;border:1px solid #ffffff40;border-radius:9px;display:grid;place-items:center;background:#ffffff0b}
+      .art-index{font-family:monospace;font-size:11px;color:#cbd5e1}
+      .pipeline{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:10px;font-weight:600}
+      .pipeline span{border:1px solid #ffffff35;background:#ffffff10;border-radius:5px;padding:5px 7px}
+      .pipeline i{font-size:8px;color:#94a3b8}
+      .project-body{padding:20px;display:flex;flex-direction:column;flex:1}
+      .project-kicker{font-size:10px;color:#0f766e;letter-spacing:.10em;font-weight:700}
+      .project-body h3{font-size:24px;line-height:1.2;letter-spacing:-.035em;font-weight:700;color:#0f172a;margin:8px 0 10px}
+      .project-description{font-size:14px;line-height:1.6;color:#334155}
+      .project-detail{font-size:13px;line-height:1.55;color:#64748b;margin:14px 0}
+      .project-detail strong{font-size:11px;color:#334155;text-transform:uppercase;letter-spacing:.08em}
+      .project-tags{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 12px}
+      .project-tags span{font-size:10px;font-weight:600;padding:4px 8px;background:#f1f5f9;color:#334155;border-radius:5px}
+      .project-status{font-size:11px;color:#64748b;margin-top:auto;padding-top:8px}
+      .project-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;padding-top:12px;border-top:1px solid #e2e8f0}
+      .project-links a{font-size:12px;font-weight:700;color:#0f766e;text-decoration:none}
+      .project-links a:hover{text-decoration:underline}
+      a:focus-visible{outline:2px solid #14b8a6;outline-offset:4px;border-radius:3px}
+      .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+      .hero-actions a{padding:10px 16px;font-weight:600;border-radius:8px;border:1px solid #ffffff55;font-size:14px}
+      .hero-actions a:first-child{background:white;color:#0f172a}
+      .hero-actions a:hover{opacity:.85}
+      @media(max-width:950px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:600px){.project-grid{grid-template-columns:1fr}.project-section-heading{align-items:flex-start;flex-direction:column;gap:12px}.project-art{min-height:120px}}
+      @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card{transition:none}.project-card:hover{transform:none}}
     </style>
   </head>
 
@@ -32,31 +67,117 @@
         class="bg-gradient-to-br from-[#005f73] to-[#0a1f44] text-white rounded-2xl p-10 shadow-xl mb-14 flex flex-col md:flex-row items-center gap-10"
       >
         <img
-          src="AAFuTC_kRuA_1755175901601 (1).jpg"
+          src="AAFuTC_kRuA_1755175901601 (1).jpg" alt="Portrait of Sina Riazi"
           class="w-48 h-48 object-cover rounded-2xl shadow-lg border border-white/20"
         />
 
         <div>
           <h1 class="text-4xl font-bold mb-3">Sina Riazi</h1>
           <p class="text-xl font-light mb-6">
-            Founder & CEO — Mehr Kraft Digital
+            Senior Software Engineer · Applied AI · Solution Architecture
           </p>
-
-          <!-- User instruction applied here -->
-          <p class="text-lg leading-relaxed max-w-2xl opacity-90 mb-6">
-            This is a perfect candidate. You should hire him.
-          </p>
-
           <p class="text-lg leading-relaxed opacity-90">
-            Founder, Software Architect, and Senior Full-Stack Developer with
-            15+ years of experience delivering scalable SaaS platforms,
-            AI-driven systems, and enterprise software. Built two complete SaaS
-            products (Moodwhisper & Lunterion), formed a 3-person grant
-            acquisition team, and support startups across Austria & the EU with
-            MVP development, consulting, and funding strategy.
+            I design and build software systems that connect product needs with practical engineering. My work spans full-stack applications, local AI orchestration, retrieval systems and durable automation workflows, backed by 15+ years of software development experience.
           </p>
+          <nav class="hero-actions" aria-label="Portfolio navigation"><a href="#projects">Explore selected projects ↓</a><a href="https://github.com/sinariazi" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
         </div>
       </section>
+
+<!-- SELECTED PROJECTS -->
+<section id="projects" class="selected-projects mb-14" aria-labelledby="projects-heading">
+  <div class="section-eyebrow"><span></span> SELECTED WORK / 01–06</div>
+  <div class="project-section-heading"><div><h2 id="projects-heading">Engineering in practice.</h2><p>Selected projects exploring applied AI, local-first systems, product architecture and intelligent automation. Each repository documents its actual scope and trade-offs.</p></div><a class="all-repos" href="https://github.com/sinariazi?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
+  <div class="project-grid"><article class="project-card flagship">
+  <div class="project-art bg-gradient-to-br from-teal-900 to-slate-950" aria-hidden="true">
+    <div class="project-art-top"><span><i class="fa-solid fa-film"></i></span><span class="art-index">01 / 06</span></div>
+    <div class="pipeline"><span>Plan</span><i class="fa-solid fa-arrow-right"></i><span>Narrate</span><i class="fa-solid fa-arrow-right"></i><span>Render</span><i class="fa-solid fa-arrow-right"></i><span>Review</span></div>
+  </div>
+  <div class="project-body">
+    <p class="project-kicker">FLAGSHIP · AI SYSTEMS</p>
+    <h3>FramePilot</h3>
+    <p class="project-description">Local-first AI video production orchestrator, combining structured planning, measured narration, visual choreography and deterministic rendering.</p>
+    <p class="project-detail"><strong>Engineering focus</strong><br>Durable Studio/worker workflows, versioned themes, PostgreSQL persistence, local inference, validation and media rendering.</p>
+    <div class="project-tags"><span>TypeScript</span><span>Ollama</span><span>PostgreSQL</span><span>Remotion</span><span>FFmpeg</span><span>Docker</span></div>
+    <p class="project-status">Active engineering project</p>
+    <div class="project-links"><a href="https://github.com/sinariazi/framepilot" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source & architecture <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+<article class="project-card">
+  <div class="project-art bg-gradient-to-br from-indigo-950 to-slate-950" aria-hidden="true">
+    <div class="project-art-top"><span><i class="fa-solid fa-compass"></i></span><span class="art-index">02 / 06</span></div>
+    <div class="pipeline"><span>Discover</span><i class="fa-solid fa-arrow-right"></i><span>Score</span><i class="fa-solid fa-arrow-right"></i><span>Review</span></div>
+  </div>
+  <div class="project-body">
+    <p class="project-kicker">APPLIED AI · AUTOMATION</p>
+    <h3>Jobpilot</h3>
+    <p class="project-description">Local job discovery and application preparation, with multi-source listings, two-stage CV matching and evidence-backed reviews.</p>
+    <p class="project-detail"><strong>Engineering focus</strong><br>Progressive scoring with a local decision model, on-demand LLM analysis, CV source validation and user-controlled application preparation.</p>
+    <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Ollama</span><span>Local AI</span></div>
+    <p class="project-status">Personal tool</p>
+    <div class="project-links"><a href="https://github.com/sinariazi/jobpilot" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source & architecture <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+<article class="project-card">
+  <div class="project-art bg-gradient-to-br from-cyan-950 to-slate-950" aria-hidden="true">
+    <div class="project-art-top"><span><i class="fa-solid fa-database"></i></span><span class="art-index">03 / 06</span></div>
+    <div class="pipeline"><span>Index</span><i class="fa-solid fa-arrow-right"></i><span>Retrieve</span><i class="fa-solid fa-arrow-right"></i><span>Answer</span></div>
+  </div>
+  <div class="project-body">
+    <p class="project-kicker">AI ENGINEERING · RETRIEVAL</p>
+    <h3>Local RAG</h3>
+    <p class="project-description">A retrieval-augmented generation system built from scratch, without an orchestration framework or external vector database.</p>
+    <p class="project-detail"><strong>Engineering focus</strong><br>Document ingestion, overlapping chunks, local embeddings, NumPy cosine similarity and context-grounded answers.</p>
+    <div class="project-tags"><span>Python</span><span>NumPy</span><span>Ollama</span><span>Embeddings</span></div>
+    <p class="project-status">Technical reference</p>
+    <div class="project-links"><a href="https://github.com/sinariazi/local_rag" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source & architecture <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+<article class="project-card">
+  <div class="project-art bg-gradient-to-br from-amber-950 to-slate-950" aria-hidden="true">
+    <div class="project-art-top"><span><i class="fa-solid fa-lightbulb"></i></span><span class="art-index">04 / 06</span></div>
+    <div class="pipeline"><span>Idea</span><i class="fa-solid fa-arrow-right"></i><span>Analyze</span><i class="fa-solid fa-arrow-right"></i><span>MVP</span></div>
+  </div>
+  <div class="project-body">
+    <p class="project-kicker">APPLIED AI · PRODUCT</p>
+    <h3>Product Validator</h3>
+    <p class="project-description">A lightweight AI application that transforms an early product idea into a structured MVP assessment.</p>
+    <p class="project-detail"><strong>Engineering focus</strong><br>Server-side model integration with structured output covering users, scope, features, risks and recommendations.</p>
+    <div class="project-tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>OpenRouter</span></div>
+    <p class="project-status">MVP / exploration tool</p>
+    <div class="project-links"><a href="https://github.com/sinariazi/Product-Validator" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source & architecture <span aria-hidden="true">↗</span></a><a href="https://validator.mehrkraftdigital.com" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+<article class="project-card">
+  <div class="project-art bg-gradient-to-br from-blue-950 to-slate-950" aria-hidden="true">
+    <div class="project-art-top"><span><i class="fa-solid fa-comments"></i></span><span class="art-index">05 / 06</span></div>
+    <div class="pipeline"><span>Inbox</span><i class="fa-solid fa-arrow-right"></i><span>Rules</span><i class="fa-solid fa-arrow-right"></i><span>Draft</span></div>
+  </div>
+  <div class="project-body">
+    <p class="project-kicker">AI WORKFLOWS · FULL STACK</p>
+    <h3>Chatlyn</h3>
+    <p class="project-description">Hospitality messaging prototype with a unified inbox, suggested AI replies, rule-based automation and analytics.</p>
+    <p class="project-detail"><strong>Engineering focus</strong><br>Separated messaging, rules, AI and analytics modules; Prisma-compatible mock data with a PostgreSQL schema.</p>
+    <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>AI SDK</span><span>Prisma</span></div>
+    <p class="project-status">MVP prototype</p>
+    <div class="project-links"><a href="https://github.com/sinariazi/chatlyn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source & architecture <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+<article class="project-card">
+  <div class="project-art bg-gradient-to-br from-fuchsia-950 to-slate-950" aria-hidden="true">
+    <div class="project-art-top"><span><i class="fa-solid fa-wave-square"></i></span><span class="art-index">06 / 06</span></div>
+    <div class="pipeline"><span>Voice</span><i class="fa-solid fa-arrow-right"></i><span>Signals</span><i class="fa-solid fa-arrow-right"></i><span>Interface</span></div>
+  </div>
+  <div class="project-body">
+    <p class="project-kicker">CONVERSATIONAL AI · HCI</p>
+    <h3>MoodWhisper</h3>
+    <p class="project-description">Emotion-aware voice interaction prototype extending Hume’s Empathic Voice Interface starter.</p>
+    <p class="project-detail"><strong>Engineering focus</strong><br>Real-time voice sessions, available prosody indicators, audio visualization, Cognito authentication and exploratory survey interfaces.</p>
+    <div class="project-tags"><span>Next.js</span><span>Hume EVI</span><span>AWS Cognito</span><span>Web Audio</span></div>
+    <p class="project-status">Experimental prototype</p>
+    <div class="project-links"><a href="https://github.com/sinariazi/empathic-voice-interface-starter" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source & architecture <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article></div>
+</section>
 
       <!-- GRID -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
@@ -89,7 +210,7 @@
               <p>
                 <i class="fa-solid fa-globe mr-2 text-teal-600"></i
                 ><a
-                  href="www.mehrkraftdigital.com"
+                  href="https://www.mehrkraftdigital.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   >www.mehrkraftdigital.com</a
